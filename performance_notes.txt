@@ -1,0 +1,2 @@
+Used code pushdown via CDS to reduce application server load.
+Aggregations handled at DB level for performance improvement.
